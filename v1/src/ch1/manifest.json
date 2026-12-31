@@ -1,0 +1,891 @@
+{
+  "chapterId": "ch1",
+  "title": "Глава 1",
+  "imageUrl": "ch1_cover.webp",
+  "version": 30,
+  "questionPool": [
+    {
+      "id": "ch1_qu_ahrest",
+      "cardId": "ahrest",
+      "question": "Дзе агрэст?",
+      "audioName": "ch1_qu_ahrest.ogg"
+    },
+    {
+      "id": "ch1_qu_ahurok",
+      "cardId": "ahurok",
+      "question": "Дзе агурок?",
+      "audioName": "ch1_qu_ahurok.ogg"
+    },
+    {
+      "id": "ch1_qu_avechka",
+      "cardId": "avechka",
+      "question": "Дзе авечка?",
+      "audioName": "ch1_qu_avechka.ogg"
+    },
+    {
+      "id": "ch1_qu_burak",
+      "cardId": "burak",
+      "question": "Дзе бурак?",
+      "audioName": "ch1_qu_burak.ogg"
+    }
+  ],
+  "cardsPool": [
+    {
+      "id": "ahrest",
+      "name": "Агрэст",
+      "imageName": "ch1_quiz_ahrest.webp",
+      "audioName": "ch1_quiz_ahrest.ogg"
+    },
+    {
+      "id": "ahurok",
+      "name": "Агурок",
+      "imageName": "ch1_quiz_ahurok.webp",
+      "audioName": "ch1_quiz_ahurok.ogg"
+    },
+    {
+      "id": "avechka",
+      "name": "Авечка",
+      "imageName": "ch1_quiz_avechka.webp",
+      "audioName": "ch1_quiz_avechka.ogg"
+    },
+    {
+      "id": "burak",
+      "name": "Бурак",
+      "imageName": "ch1_quiz_burak.webp",
+      "audioName": "ch1_quiz_burak.ogg"
+    },
+    {
+      "id": "busel",
+      "name": "Бусел",
+      "imageName": "ch1_quiz_busel.webp",
+      "audioName": "ch1_quiz_busel.ogg"
+    },
+    {
+      "id": "chabor",
+      "name": "Чабор",
+      "imageName": "ch1_quiz_chabor.webp",
+      "audioName": "ch1_quiz_chabor.ogg"
+    },
+    {
+      "id": "charaviki",
+      "name": "Чаравікі",
+      "imageName": "ch1_quiz_charaviki.webp",
+      "audioName": "ch1_quiz_charaviki.ogg"
+    },
+    {
+      "id": "charnica",
+      "name": "Чарніца",
+      "imageName": "ch1_quiz_charnica.webp",
+      "audioName": "ch1_quiz_charnica.ogg"
+    },
+    {
+      "id": "dzmukhavets",
+      "name": "Дзмухавец",
+      "imageName": "ch1_quiz_dzmukhavets.webp",
+      "audioName": "ch1_quiz_dzmukhavets.ogg"
+    },
+    {
+      "id": "dzyauchynka",
+      "name": "Дзяўчынка",
+      "imageName": "ch1_quiz_dzyauchynka.webp",
+      "audioName": "ch1_quiz_dzyauchynka.ogg"
+    },
+    {
+      "id": "huzik",
+      "name": "Гузік",
+      "imageName": "ch1_quiz_huzik.webp",
+      "audioName": "ch1_quiz_huzik.ogg"
+    }
+  ],
+  "stories": [
+    {
+      "id": "ch1_st1",
+      "title": "Пачатак падарожжа",
+      "imageUrl": "ch1_st1_bg.webp",
+      "storySteps": [
+        {
+          "stepNumber": 1,
+          "type": "saga",
+          "id": "ch1_st1_saga_part1",
+          "name": "Частка 1",
+          "title": "Частка 1",
+          "imageUrl": "",
+          "sagaSteps": [
+            {
+              "stepOrder": 1,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Жыў-быў кот Рагвалод. \nБольш за ўсё на свеце ён любіў грэцца на сонейку.",
+                "imageUrl": "ch1_st1_saga_1.webp",
+                "audioName": "ch1_st1_saga_1.ogg"
+              }
+            },
+            {
+              "stepOrder": 2,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Аднойчы Рагвалод прыйшоў да ракі.",
+                "imageUrl": "ch1_st1_saga_2.webp",
+                "audioName": "ch1_st1_saga_2.ogg"
+              }
+            },
+            {
+              "stepOrder": 3,
+              "type": "sagaText",
+              "content": {
+                "contentText": "На беразе быў драўляны пірс. \nКот лёг на цёплыя дошкі, выцягнуў лапкі і стаў назіраць за вадой.",
+                "imageUrl": "ch1_st1_saga_3.webp",
+                "audioName": "ch1_st1_saga_3.ogg"
+              }
+            },
+            {
+              "stepOrder": 4,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Раптам да самага пірса падплыла вялікая срэбная рыба.",
+                "imageUrl": "ch1_st1_saga_4.webp",
+                "audioName": "ch1_st1_saga_4.ogg"
+              }
+            },
+            {
+              "stepOrder": 5,
+              "type": "sagaQuiz",
+              "content": {
+                "questionText": "Што больш за ўсё на свеце любіў кот Рагвалод?",
+                "imageUrl": "sagaQuizBg.webp",
+                "audioName": "ch1_st1_saga_qu_1.ogg",
+                "answers": [
+                  {
+                    "isCorrect": false,
+                    "answerText": "лятаць у аблоках",
+                    "audioName": "ch1_st1_saga_qu_1_a_1.ogg",
+                    "imageUrl": ""
+                  },
+                  {
+                    "isCorrect": false,
+                    "answerText": "сядзець у вадзе",
+                    "audioName": "ch1_st1_saga_qu_1_a_2.ogg",
+                    "imageUrl": ""
+                  },
+                  {
+                    "isCorrect": true,
+                    "answerText": "грэцца на сонейку",
+                    "audioName": "ch1_st1_saga_qu_1_a_3.ogg",
+                    "imageUrl": ""
+                  }
+                ]
+              }
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "step",
+              "widthType": "wide",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "type": "miniGames",
+          "stepNumber": 2,
+          "imageUrl": "",
+          "steps": [
+            {
+              "type": "quizCards",
+              "order": 1,
+              "title": "Quiz cards",
+              "count": 2,
+              "isHardMode": false
+            },
+            {
+              "type": "quizQuestions",
+              "order": 2,
+              "title": "Quiz questions",
+              "count": 2,
+              "isHardMode": false
+            },
+            {
+              "type": "quizCards",
+              "order": 3,
+              "title": "Hard quiz cards",
+              "count": 2,
+              "isHardMode": true
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "left",
+              "contentType": "step",
+              "widthType": "narrow",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "stepNumber": 3,
+          "type": "saga",
+          "id": "ch1_st1_saga_part2",
+          "name": "Частка 2",
+          "title": "Частка 2",
+          "imageUrl": "",
+          "sagaSteps": [
+            {
+              "stepOrder": 1,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Рагвалод вырашыў з ёй пагуляць. \nЁн асцярожна апусціў лапку і \nлёгка дакрануўся да яе спіны. \nРыба замерла.",
+                "imageUrl": "ch1_st1_saga_5.webp",
+                "audioName": "ch1_st1_saga_5.ogg"
+              }
+            },
+            {
+              "stepOrder": 2,
+              "type": "sagaText",
+              "content": {
+                "contentText": "І тут з-за кустоў з гучным брэхам выскачыў сабака!",
+                "imageUrl": "ch1_st1_saga_6.webp",
+                "audioName": "ch1_st1_saga_6.ogg"
+              }
+            },
+            {
+              "stepOrder": 3,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Рагвалод так спалохаўся, што рэзка падскочыў, страціў раўнавагу і зваліўся ў раку.",
+                "imageUrl": "ch1_st1_saga_7.webp",
+                "audioName": "ch1_st1_saga_7.ogg"
+              }
+            },
+            {
+              "stepOrder": 4,
+              "type": "sagaQuiz",
+              "content": {
+                "questionText": "Чаму кот апынуўся ў вадзе?",
+                "imageUrl": "sagaQuizBg.webp",
+                "audioName": "ch1_st1_saga_qu_2.ogg",
+                "answers": [
+                  {
+                    "isCorrect": false,
+                    "answerText": "стала горача",
+                    "audioName": "ch1_st1_saga_qu_2_a_1.ogg",
+                    "imageUrl": ""
+                  },
+                  {
+                    "isCorrect": true,
+                    "answerText": "спалохауся сабаку",
+                    "audioName": "ch1_st1_saga_qu_2_a_2.ogg",
+                    "imageUrl": ""
+                  },
+                  {
+                    "isCorrect": false,
+                    "answerText": "вучыцца плаваць",
+                    "audioName": "ch1_st1_saga_qu_2_a_3.ogg",
+                    "imageUrl": ""
+                  }
+                ]
+              }
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "step",
+              "widthType": "narrow",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "type": "miniGames",
+          "stepNumber": 4,
+          "imageUrl": "",
+          "steps": [
+            {
+              "type": "swipeCards",
+              "order": 1,
+              "title": "Swipe Cards",
+              "count": 3,
+              "isHardMode": false
+            },
+            {
+              "type": "swipeCards",
+              "order": 2,
+              "title": "Hard Swipe cards",
+              "count": 3,
+              "isHardMode": true
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "lottie",
+              "path": "heart.json",
+              "dx": -29.0,
+              "dy": 0.0
+            },
+            {
+              "slot": "right",
+              "contentType": "step",
+              "widthType": "narrow",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "type": "game2d",
+          "stepNumber": 5,
+          "imageUrl": "",
+          "id": "ch1_st1_game",
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "step",
+              "widthType": "wide",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch1_st2",
+      "title": "Шалёны шлях",
+      "imageUrl": "ch1_st2_bg.webp",
+      "storySteps": [
+        {
+          "stepNumber": 6,
+          "type": "saga",
+          "id": "ch1_st2_saga_part1",
+          "name": "Частка 1",
+          "title": "Частка 1",
+          "imageUrl": "",
+          "sagaSteps": [
+            {
+              "stepOrder": 1,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Каб не патануць, ён выпадкова ўчапіўся кіпцюрамі за луску вялікай рыбы.",
+                "imageUrl": "ch1_st2_saga_1.webp",
+                "audioName": "ch1_st2_saga_1.ogg"
+              }
+            },
+            {
+              "stepOrder": 2,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Рыба таксама спалохалася і хутка паплыла наперад.",
+                "imageUrl": "ch1_st2_saga_2.webp",
+                "audioName": "ch1_st2_saga_2.ogg"
+              }
+            },
+            {
+              "stepOrder": 3,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Рагвалод трымаўся за яе з усіх сіл. \nЗдавалася, што ён едзе па хвалях, нібы на лодцы.",
+                "imageUrl": "ch1_st2_saga_3.webp",
+                "audioName": "ch1_st2_saga_3.ogg"
+              }
+            },
+            {
+              "stepOrder": 4,
+              "type": "sagaQuiz",
+              "content": {
+                "questionText": "Як кот плыў па рацэ?",
+                "imageUrl": "sagaQuizBg.webp",
+                "audioName": "ch1_st2_saga_qu_1.ogg",
+                "answers": [
+                  {
+                    "isCorrect": false,
+                    "answerText": "Ён плыў на рачным трамвайчыку",
+                    "audioName": "ch1_st2_saga_qu_1_a_1.ogg",
+                    "imageUrl": ""
+                  },
+                  {
+                    "isCorrect": true,
+                    "answerText": "Кот ухапіўся за рыбу, і яна яго цягнула",
+                    "audioName": "ch1_st2_saga_qu_1_a_2.ogg",
+                    "imageUrl": ""
+                  },
+                  {
+                    "isCorrect": false,
+                    "answerText": "Плыў на лодцы",
+                    "audioName": "ch1_st2_saga_qu_1_a_3.ogg",
+                    "imageUrl": ""
+                  }
+                ]
+              }
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "step",
+              "widthType": "wide",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "type": "miniGames",
+          "stepNumber": 7,
+          "imageUrl": "",
+          "steps": [
+            {
+              "type": "quizCards",
+              "order": 1,
+              "title": "Quiz cards",
+              "count": 2,
+              "isHardMode": false
+            },
+            {
+              "type": "quizQuestions",
+              "order": 2,
+              "title": "Quiz questions",
+              "count": 2,
+              "isHardMode": false
+            },
+            {
+              "type": "quizCards",
+              "order": 3,
+              "title": "Hard quiz cards",
+              "count": 2,
+              "isHardMode": true
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "left",
+              "contentType": "step",
+              "widthType": "narrow",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "stepNumber": 8,
+          "type": "saga",
+          "id": "ch1_st2_saga_part2",
+          "name": "Частка 2",
+          "title": "Частка 2",
+          "imageUrl": "",
+          "sagaSteps": [
+            {
+              "stepOrder": 1,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Вада пырскала кату ў вушы, а мокрыя вусы прыліплі да шчок. Ён закрычаў:",
+                "imageUrl": "ch1_st2_saga_4.webp",
+                "audioName": "ch1_st2_saga_4.ogg"
+              }
+            },
+            {
+              "stepOrder": 2,
+              "type": "sagaDialogLine",
+              "content": {
+                "imageUrl": "ch1_st2_saga_5.webp",
+                "lines": [
+                  {
+                    "lineOrder": 1,
+                    "isLeft": true,
+                    "text": "Дапамажыце! Ратуйце! Зніміце мяне з гэтай вялізнай рыбы!",
+                    "audioName": "ch1_st2_saga_5_dialog_1.ogg",
+                    "imageUrl": "kot_avatar.webp"
+                  },
+                  {
+                    "lineOrder": 2,
+                    "isLeft": false,
+                    "text": "Сам злазь! Ты мне ўсю луску падрапаў!",
+                    "audioName": "ch1_st2_saga_5_dialog_2.ogg",
+                    "imageUrl": "ryba_avatar.webp"
+                  },
+                  {
+                    "lineOrder": 3,
+                    "isLeft": true,
+                    "text": "Не магу! Я вельмі баюся і не магу адпусціць лапы!",
+                    "audioName": "ch1_st2_saga_5_dialog_3.ogg",
+                    "imageUrl": "kot_avatar.webp"
+                  },
+                  {
+                    "lineOrder": 4,
+                    "isLeft": false,
+                    "text": "Калі не адпусцішся, я нырну на самае дно!",
+                    "audioName": "ch1_st2_saga_5_dialog_4.ogg",
+                    "imageUrl": "ryba_avatar.webp"
+                  },
+                  {
+                    "lineOrder": 5,
+                    "isLeft": true,
+                    "text": "Не трэба! Я хатні кот і плаваць не ўмею!",
+                    "audioName": "ch1_st2_saga_5_dialog_5.ogg",
+                    "imageUrl": "kot_avatar.webp"
+                  },
+                  {
+                    "lineOrder": 6,
+                    "isLeft": false,
+                    "text": "Тады трымайся. Я падплыву да берага.",
+                    "audioName": "ch1_st2_saga_5_dialog_6.ogg",
+                    "imageUrl": "ryba_avatar.webp"
+                  }
+                ]
+              }
+            },
+            {
+              "stepOrder": 3,
+              "type": "sagaQuiz",
+              "content": {
+                "questionText": "Што Рагвалод зрабіў з луской рыбы?",
+                "imageUrl": "sagaQuizBg.webp",
+                "audioName": "ch1_st2_saga_qu_2.ogg",
+                "answers": [
+                  {
+                    "isCorrect": false,
+                    "answerText": "Сабраў луску ў кішэню на памяць",
+                    "audioName": "ch1_st2_saga_qu_2_a_1.ogg",
+                    "imageUrl": ""
+                  },
+                  {
+                    "isCorrect": false,
+                    "answerText": "Пафарбаваў луску ў сіні колер",
+                    "audioName": "ch1_st2_saga_qu_2_a_2.ogg",
+                    "imageUrl": ""
+                  },
+                  {
+                    "isCorrect": true,
+                    "answerText": "Падрапаў яе кіпцюрамі, калі ўхапіўся за рыбу",
+                    "audioName": "ch1_st2_saga_qu_2_a_3.ogg",
+                    "imageUrl": ""
+                  }
+                ]
+              }
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "step",
+              "widthType": "narrow",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "type": "miniGames",
+          "stepNumber": 9,
+          "imageUrl": "",
+          "steps": [
+            {
+              "type": "swipeCards",
+              "order": 1,
+              "title": "Swipe Cards",
+              "count": 3,
+              "isHardMode": false
+            },
+            {
+              "type": "swipeCards",
+              "order": 2,
+              "title": "Hard Swipe cards",
+              "count": 3,
+              "isHardMode": true
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "svg",
+              "path": "heart.svg",
+              "dx": -29.0,
+              "dy": 0.0
+            },
+            {
+              "slot": "right",
+              "contentType": "step",
+              "widthType": "narrow",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "type": "game2d",
+          "stepNumber": 10,
+          "imageUrl": "",
+          "id": "ch1_st2_game",
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "step",
+              "widthType": "wide",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch1_st3",
+      "title": "Канцавы прыпынак",
+      "imageUrl": "ch1_st3_bg.webp",
+      "storySteps": [
+        {
+          "stepNumber": 11,
+          "type": "saga",
+          "id": "ch1_st3_saga_part1",
+          "name": "Частка 1",
+          "title": "Частка 1",
+          "imageUrl": "",
+          "sagaSteps": [
+            {
+              "stepOrder": 1,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Неўзабаве рыба даплыла да мелкаводдзя і рэзка спынілася.",
+                "imageUrl": "ch1_st3_saga_1.webp",
+                "audioName": "ch1_st3_saga_1.ogg"
+              }
+            },
+            {
+              "stepOrder": 2,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Рагвалод не ўтрымаўся, адпусціў луску і плюхнуўся ў ваду каля самага берага.",
+                "imageUrl": "ch1_st3_saga_2.webp",
+                "audioName": "ch1_st3_saga_2.ogg"
+              }
+            },
+            {
+              "stepOrder": 3,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Рыба ўздыхнула з палёгкай, махнула хвастом і знікла ў глыбіні.",
+                "imageUrl": "ch1_st3_saga_3.webp",
+                "audioName": "ch1_st3_saga_3.ogg"
+              }
+            },
+            {
+              "stepOrder": 4,
+              "type": "sagaQuiz",
+              "content": {
+                "questionText": "Чаму Рагвалод адпусціў рыбу?",
+                "imageUrl": "sagaQuizBg.webp",
+                "audioName": "ch1_st3_saga_qu_1.ogg",
+                "answers": [
+                  {
+                    "isCorrect": false,
+                    "answerText": "Ён прыехаў на свой прыпынак і выйшаў",
+                    "audioName": "ch1_st3_saga_qu_1_a_1.ogg",
+                    "imageUrl": ""
+                  },
+                  {
+                    "isCorrect": true,
+                    "answerText": "Рыба зрабіла рэзкі манёўр каля берага, і ён не ўтрымаўся",
+                    "audioName": "ch1_st3_saga_qu_1_a_2.ogg",
+                    "imageUrl": ""
+                  },
+                  {
+                    "isCorrect": false,
+                    "answerText": "Ён захацеў палятаць, як птушачка",
+                    "audioName": "ch1_st3_saga_qu_1_a_3.ogg",
+                    "imageUrl": ""
+                  }
+                ]
+              }
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "step",
+              "widthType": "wide",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "type": "miniGames",
+          "stepNumber": 12,
+          "imageUrl": "",
+          "steps": [
+            {
+              "type": "quizCards",
+              "order": 1,
+              "title": "Quiz cards",
+              "count": 2,
+              "isHardMode": false
+            },
+            {
+              "type": "quizQuestions",
+              "order": 2,
+              "title": "Quiz questions",
+              "count": 2,
+              "isHardMode": false
+            },
+            {
+              "type": "quizCards",
+              "order": 3,
+              "title": "Hard quiz cards",
+              "count": 2,
+              "isHardMode": true
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "left",
+              "contentType": "step",
+              "widthType": "narrow",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "stepNumber": 13,
+          "type": "saga",
+          "id": "ch1_st3_saga_part2",
+          "name": "Частка 2",
+          "title": "Частка 2",
+          "imageUrl": "",
+          "sagaSteps": [
+            {
+              "stepOrder": 1,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Рагвалод выбраўся на сухі бераг. Кот быў мокры з галавы да лап, стомлены і разгублены.",
+                "imageUrl": "ch1_st3_saga_4.webp",
+                "audioName": "ch1_st3_saga_4.ogg"
+              }
+            },
+            {
+              "stepOrder": 2,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Агледзеўся. Ён апынуўся далёка ад дому. Ні пірса, ні сабакі, ні роднай вёскі ўжо не было відаць.",
+                "imageUrl": "ch1_st3_saga_5.webp",
+                "audioName": "ch1_st3_saga_5.ogg"
+              }
+            },
+            {
+              "stepOrder": 3,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Перад ім шумела рака, а за ёй цягнуўся вялікі цёмны лес. Высокія дрэвы амаль закрывалі сонца.",
+                "imageUrl": "ch1_st3_saga_6.webp",
+                "audioName": "ch1_st3_saga_6.ogg"
+              }
+            },
+            {
+              "stepOrder": 4,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Рагвалод глыбока ўздыхнуў, набраўся смеласці і зрабіў першы крок у невядомы лес.",
+                "imageUrl": "ch1_st3_saga_7.webp",
+                "audioName": "ch1_st3_saga_7.ogg"
+              }
+            },
+            {
+              "stepOrder": 5,
+              "type": "sagaQuiz",
+              "content": {
+                "questionText": "Чаму кату было сумна?",
+                "imageUrl": "sagaQuizBg.webp",
+                "audioName": "ch1_st3_saga_qu_2.ogg",
+                "answers": [
+                  {
+                    "isCorrect": true,
+                    "answerText": "Ён згубіўся і быў далёка ад хаты",
+                    "audioName": "ch1_st3_saga_qu_2_a_1.ogg",
+                    "imageUrl": ""
+                  },
+                  {
+                    "isCorrect": false,
+                    "answerText": "Рыба забрала ягоны пінжак",
+                    "audioName": "ch1_st3_saga_qu_2_a_2.ogg",
+                    "imageUrl": ""
+                  },
+                  {
+                    "isCorrect": false,
+                    "answerText": "Яго карабель трапіў у шторм",
+                    "audioName": "ch1_st3_saga_qu_2_a_3.ogg",
+                    "imageUrl": ""
+                  }
+                ]
+              }
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "step",
+              "widthType": "narrow",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "type": "miniGames",
+          "stepNumber": 14,
+          "imageUrl": "",
+          "steps": [
+            {
+              "type": "swipeCards",
+              "order": 1,
+              "title": "Swipe Cards",
+              "count": 3,
+              "isHardMode": false
+            },
+            {
+              "type": "swipeCards",
+              "order": 2,
+              "title": "Hard Swipe cards",
+              "count": 3,
+              "isHardMode": true
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "svg",
+              "path": "heart.svg",
+              "dx": -29.0,
+              "dy": 0.0
+            },
+            {
+              "slot": "right",
+              "contentType": "step",
+              "widthType": "narrow",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "type": "game2d",
+          "stepNumber": 15,
+          "imageUrl": "",
+          "id": "ch1_st3_game",
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "step",
+              "widthType": "wide",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

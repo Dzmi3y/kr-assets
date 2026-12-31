@@ -1,0 +1,268 @@
+{
+  "chapterId": "ch2",
+  "title": "Глава 2",
+  "imageUrl": "ch2_cover.webp",
+  "version": 1,
+  "questionPool": [
+    {
+      "id": "ch2_qu_kachka",
+      "cardId": "kachka",
+      "question": "Гэта качка?",
+      "audioName": "ch2_qu_kachka.ogg"
+    },
+    {
+      "id": "ch2_qu_kapyalyush",
+      "cardId": "kapyalyush",
+      "question": "Гэта капялюш?",
+      "audioName": "ch2_qu_kapyalyush.ogg"
+    }
+  ],
+  "cardsPool": [
+    {
+      "id": "kachka",
+      "name": "Качка",
+      "imageName": "ch2_quiz_kachka.webp",
+      "audioName": "ch2_quiz_kachka.ogg"
+    },
+    {
+      "id": "kapyalyush",
+      "name": "Капялюш",
+      "imageName": "ch2_quiz_kapyalyush.webp",
+      "audioName": "ch2_quiz_kapyalyush.ogg"
+    },
+    {
+      "id": "karova",
+      "name": "Карова",
+      "imageName": "ch2_quiz_karova.webp",
+      "audioName": "ch2_quiz_karova.ogg"
+    },
+    {
+      "id": "kashulya",
+      "name": "Кашуля",
+      "imageName": "ch2_quiz_kashulya.webp",
+      "audioName": "ch2_quiz_kashulya.ogg"
+    },
+    {
+      "id": "klubnika",
+      "name": "Клубніка",
+      "imageName": "ch2_quiz_klubnika.webp",
+      "audioName": "ch2_quiz_klubnika.ogg"
+    },
+    {
+      "id": "kon",
+      "name": "Конь",
+      "imageName": "ch2_quiz_kon.webp",
+      "audioName": "ch2_quiz_kon.ogg"
+    },
+    {
+      "id": "kot",
+      "name": "Кот",
+      "imageName": "ch2_quiz_kot.webp",
+      "audioName": "ch2_quiz_kot.ogg"
+    },
+    {
+      "id": "kozachka",
+      "name": "Козачка",
+      "imageName": "ch2_quiz_kozachka.webp",
+      "audioName": "ch2_quiz_kozachka.ogg"
+    },
+    {
+      "id": "lisa",
+      "name": "Ліса",
+      "imageName": "ch2_quiz_lisa.webp",
+      "audioName": "ch2_quiz_lisa.ogg"
+    },
+    {
+      "id": "los",
+      "name": "Лось",
+      "imageName": "ch2_quiz_los.webp",
+      "audioName": "ch2_quiz_los.ogg"
+    },
+    {
+      "id": "myadzvedz",
+      "name": "Мядзведзь",
+      "imageName": "ch2_quiz_myadzvedz.webp",
+      "audioName": "ch2_quiz_myadzvedz.ogg"
+    }
+  ],
+  "stories": [
+    {
+      "id": "ch2_st1_story_radzivily",
+      "title": "Чек чек!",
+      "imageUrl": "ch2_st1_bg.webp",
+      "storySteps": [
+        {
+          "stepNumber": 16,
+          "type": "saga",
+          "id": "ch2_st1_saga_radzivily_part1",
+          "name": "Радзівілы Частка 1",
+          "title": "Частка 1",
+          "imageUrl": "",
+          "sagaSteps": [
+            {
+              "stepOrder": 1,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Hello. some text",
+                "imageUrl": "ch2_st1_saga_hello.webp",
+                "audioName": "ch2_st1_saga_hello.ogg"
+              }
+            },
+            {
+              "stepOrder": 2,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Lala. some text",
+                "imageUrl": "ch2_st1_saga_lala.webp",
+                "audioName": "ch2_st1_saga_lala.ogg"
+              }
+            },
+            {
+              "stepOrder": 3,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Goodbye. some text",
+                "imageUrl": "ch2_st1_saga_goodbye.webp",
+                "audioName": "ch2_st1_saga_goodbye.ogg"
+              }
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "left",
+              "contentType": "step",
+              "widthType": "narrow",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "type": "miniGames",
+          "stepNumber": 17,
+          "imageUrl": "",
+          "steps": [
+            {
+              "type": "quizCards",
+              "order": 1,
+              "title": "Quiz cards",
+              "count": 2,
+              "isHardMode": false
+            },
+            {
+              "type": "quizCards",
+              "order": 2,
+              "title": "Hard quiz cards",
+              "count": 2,
+              "isHardMode": true
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "step",
+              "widthType": "narrow",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "stepNumber": 18,
+          "type": "saga",
+          "id": "ch2_st1_saga_radzivily_part2",
+          "name": "Радзівілы Частка 2",
+          "title": "Частка 2",
+          "imageUrl": "",
+          "sagaSteps": [
+            {
+              "stepOrder": 1,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Hey. some text",
+                "imageUrl": "ch2_st1_saga_hey.webp",
+                "audioName": "ch2_st1_saga_hey.ogg"
+              }
+            },
+            {
+              "stepOrder": 2,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Ho. some text",
+                "imageUrl": "ch2_st1_saga_ho.webp",
+                "audioName": "ch2_st1_saga_ho.ogg"
+              }
+            },
+            {
+              "stepOrder": 3,
+              "type": "sagaText",
+              "content": {
+                "contentText": "Let's go. some text",
+                "imageUrl": "ch2_st1_saga_go.webp",
+                "audioName": "ch2_st1_saga_go.ogg"
+              }
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "svg",
+              "path": "ch2_st1_bg_dec_heart.svg",
+              "dx": -29.0,
+              "dy": 0.0
+            },
+            {
+              "slot": "right",
+              "contentType": "step",
+              "widthType": "narrow",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        },
+        {
+          "type": "miniGames",
+          "stepNumber": 19,
+          "imageUrl": "",
+          "steps": [
+            {
+              "type": "swipeCards",
+              "order": 1,
+              "title": "Swipe Cards",
+              "count": 2,
+              "isHardMode": false
+            },
+            {
+              "type": "swipeCards",
+              "order": 2,
+              "title": "Hard Swipe cards",
+              "count": 2,
+              "isHardMode": true
+            }
+          ],
+          "layoutRows": [
+            {
+              "slot": "center",
+              "contentType": "step",
+              "widthType": "wide",
+              "dx": 0.0,
+              "dy": 0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch2_st2_story_radzivily",
+      "title": "Чек чек2!",
+      "imageUrl": "ch2_st2_bg.webp",
+      "storySteps": []
+    },
+    {
+      "id": "ch2_st3_story_radzivily",
+      "title": "Чек чек3!",
+      "imageUrl": "ch2_st3_bg.webp",
+      "storySteps": []
+    }
+  ]
+}
