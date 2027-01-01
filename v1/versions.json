@@ -2,11 +2,11 @@
   {
     "chapterId": "ch1",
     "title": "Глава 1",
-    "version": 30
+    "version": 35
   },
   {
     "chapterId": "ch2",
     "title": "Глава 2",
-    "version": 3
+    "version": 4
   }
 ]

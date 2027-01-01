@@ -2,7 +2,7 @@
   "chapterId": "ch2",
   "title": "Глава 2",
   "imageUrl": "ch2_cover.webp",
-  "version": 1,
+  "version": 4,
   "questionPool": [
     {
       "id": "ch2_qu_kachka",
@@ -31,12 +31,6 @@
       "audioName": "ch2_quiz_kapyalyush.ogg"
     },
     {
-      "id": "karova",
-      "name": "Карова",
-      "imageName": "ch2_quiz_karova.webp",
-      "audioName": "ch2_quiz_karova.ogg"
-    },
-    {
       "id": "kashulya",
       "name": "Кашуля",
       "imageName": "ch2_quiz_kashulya.webp",
@@ -53,12 +47,6 @@
       "name": "Конь",
       "imageName": "ch2_quiz_kon.webp",
       "audioName": "ch2_quiz_kon.ogg"
-    },
-    {
-      "id": "kot",
-      "name": "Кот",
-      "imageName": "ch2_quiz_kot.webp",
-      "audioName": "ch2_quiz_kot.ogg"
     },
     {
       "id": "kozachka",

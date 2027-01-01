@@ -2,30 +2,54 @@
   "chapterId": "ch1",
   "title": "Глава 1",
   "imageUrl": "ch1_cover.webp",
-  "version": 30,
+  "version": 35,
   "questionPool": [
     {
-      "id": "ch1_qu_ahrest",
-      "cardId": "ahrest",
-      "question": "Дзе агрэст?",
+      "id": "ch1_qu_hryb",
+      "cardId": "hryb",
+      "question": "Ніколі шапкі \nне здымае,\nбо ні адной рукі \nне мае",
       "audioName": "ch1_qu_ahrest.ogg"
     },
     {
       "id": "ch1_qu_ahurok",
       "cardId": "ahurok",
-      "question": "Дзе агурок?",
+      "question": "На градцы зялёны, \nа ў бочцы - салёны",
       "audioName": "ch1_qu_ahurok.ogg"
     },
     {
-      "id": "ch1_qu_avechka",
-      "cardId": "avechka",
-      "question": "Дзе авечка?",
+      "id": "ch1_qu_sabaka",
+      "cardId": "sabaka",
+      "question": "Ляжыць пад ганкам, \nхвост абаранкам",
       "audioName": "ch1_qu_avechka.ogg"
     },
     {
-      "id": "ch1_qu_burak",
-      "cardId": "burak",
-      "question": "Дзе бурак?",
+      "id": "ch1_qu_karova",
+      "cardId": "karova",
+      "question": "Пасярод двара \nстаіць гара, спераду вілы, \nззаду мятла",
+      "audioName": "ch1_qu_burak.ogg"
+    },
+    {
+      "id": "ch1_qu_vozyk",
+      "cardId": "vozyk",
+      "question": "Пад соснамі, \nпад ёлкамі \nляжыць клубок \nз іголкамі",
+      "audioName": "ch1_qu_burak.ogg"
+    },
+    {
+      "id": "ch1_qu_myska",
+      "cardId": "myska",
+      "question": "Пад падлогай жыве, \nзерне грызе, \nлюбіць крошкі \nбаіцца кошкі",
+      "audioName": "ch1_qu_burak.ogg"
+    },
+    {
+      "id": "ch1_qu_kotsik",
+      "cardId": "kotsik",
+      "question": "Мяккія лапкі, \nу лапках драпкі, \nруды жывоцік, \nну хто ж гэта?",
+      "audioName": "ch1_qu_burak.ogg"
+    },
+    {
+      "id": "ch1_qu_ryba",
+      "cardId": "ryba",
+      "question": "Круціць хвосцікам \nтуды і сюды, \nНе вылазіць \nніколі з вады",
       "audioName": "ch1_qu_burak.ogg"
     }
   ],
@@ -95,6 +119,78 @@
       "name": "Гузік",
       "imageName": "ch1_quiz_huzik.webp",
       "audioName": "ch1_quiz_huzik.ogg"
+    },
+    {
+      "id": "dzmukhavets",
+      "name": "Дзмухавец",
+      "imageName": "ch1_quiz_dzmukhavets.webp",
+      "audioName": "ch1_quiz_dzmukhavets.ogg"
+    },
+    {
+      "id": "vozyk",
+      "name": "Вожык",
+      "imageName": "ch1_quiz_vozyk.webp",
+      "audioName": "ch1_quiz_dzmukhavets.ogg"
+    },
+    {
+      "id": "ryba",
+      "name": "Рыба",
+      "imageName": "ch1_quiz_ryba.webp",
+      "audioName": "ch1_quiz_dzmukhavets.ogg"
+    },
+    {
+      "id": "ramonak",
+      "name": "Рамонак",
+      "imageName": "ch1_quiz_ramonak.webp",
+      "audioName": "ch1_quiz_dzmukhavets.ogg"
+    },
+    {
+      "id": "myska",
+      "name": "Мышка",
+      "imageName": "ch1_quiz_myska.webp",
+      "audioName": "ch1_quiz_dzmukhavets.ogg"
+    },
+    {
+      "id": "kotsik",
+      "name": "Коцік",
+      "imageName": "ch1_quiz_kotsik.webp",
+      "audioName": "ch1_quiz_dzmukhavets.ogg"
+    },
+    {
+      "id": "kipciury",
+      "name": "Кіпцюры",
+      "imageName": "ch1_quiz_kipciury.webp",
+      "audioName": "ch1_quiz_dzmukhavets.ogg"
+    },
+    {
+      "id": "karova",
+      "name": "Карова",
+      "imageName": "ch1_quiz_karova.webp",
+      "audioName": "ch1_quiz_dzmukhavets.ogg"
+    },
+    {
+      "id": "hryb",
+      "name": "Грыб",
+      "imageName": "ch1_quiz_hryb.webp",
+      "audioName": "ch1_quiz_dzmukhavets.ogg"
+    },
+    {
+      "id": "dreva",
+      "name": "Дрэва",
+      "imageName": "ch1_quiz_dreva.webp",
+      "audioName": "ch1_quiz_dzmukhavets.ogg"
+    },
+    {
+      "id": "chvali",
+      "name": "Хвалі",
+      "imageName": "ch1_quiz_chvali.webp",
+      "audioName": "ch1_quiz_dzmukhavets.ogg"
+    },
+    {
+      "id": "sabaka",
+      "name": "Сабака",
+      "imageName": "ch1_quiz_sabaka.webp",
+      "audioName": "ch1_quiz_dzmukhavets.ogg"
     }
   ],
   "stories": [
@@ -600,13 +696,6 @@
           ],
           "layoutRows": [
             {
-              "slot": "center",
-              "contentType": "svg",
-              "path": "heart.svg",
-              "dx": -29.0,
-              "dy": 0.0
-            },
-            {
               "slot": "right",
               "contentType": "step",
               "widthType": "narrow",
@@ -854,13 +943,6 @@
             }
           ],
           "layoutRows": [
-            {
-              "slot": "center",
-              "contentType": "svg",
-              "path": "heart.svg",
-              "dx": -29.0,
-              "dy": 0.0
-            },
             {
               "slot": "right",
               "contentType": "step",
